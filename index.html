@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharky Fitness — Fitness Coach &amp; AIML</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="bg-glows" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+
+  <header>
+    <div class="logo"><span class="dot"></span>SHARKY FITNESS</div>
+    <button class="nav-toggle" id="navToggle">MENU</button>
+    <nav>
+      <ul id="navList">
+        <li><a data-page="home" class="active">Home</a></li>
+        <li><a data-page="about">About</a></li>
+        <li><a data-page="services">Services</a></li>
+        <li><a data-page="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME ============ -->
+    <div class="page active" id="page-home">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Fitness Coach · Diet Strategist · AIML Student</div>
+          <h1>Train with <span>discipline</span>.<br>Think with <span>data</span>.</h1>
+          <div class="hero-role">
+            <em>01.</em> Personal Training <em>02.</em> Diet Programming <em>03.</em> AIML @ College
+          </div>
+          <p class="lead">I'm Sharky — a fitness coach and diet planner who builds transformation programs the same way
+            I approach machine learning: with structure, measurement, and iteration. No guesswork, just a plan that
+            adapts to your data.</p>
+          <div class="hero-actions">
+            <a class="btn" data-page="contact">Book a consultation →</a>
+            <a class="btn ghost" data-page="services">View programs</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="num">120+</div>
+              <div class="label">Clients coached</div>
+            </div>
+            <div>
+              <div class="num">3.5 yrs</div>
+              <div class="label">Coaching experience</div>
+            </div>
+            <div>
+              <div class="num">92%</div>
+              <div class="label">Goal completion rate</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" id="heroVisual">
+          <img src="assets/hero/seenu%20port%201(1).png" alt="Sharky — fitness coach and AIML student" width="800"
+            height="1000" loading="eager" decoding="async" fetchpriority="high">
+          <div class="tag">Madurai, TN</div>
+        </div>
+      </section>
+
+      <div class="marquee-wrap">
+        <div class="marquee">
+          <span>STRENGTH TRAINING</span><span>FAT LOSS PROGRAMMING</span><span>MACRO-BASED DIET PLANS</span>
+          <span>HYPERTROPHY COACHING</span><span>DATA-DRIVEN COACHING</span><span>AIML B.TECH</span>
+          <span>STRENGTH TRAINING</span><span>FAT LOSS PROGRAMMING</span><span>MACRO-BASED DIET PLANS</span>
+          <span>HYPERTROPHY COACHING</span><span>DATA-DRIVEN COACHING</span><span>AIML B.TECH</span>
+        </div>
+      </div>
+
+      <section>
+        <div class="section-head fade-up">
+          <div class="eyebrow">What I do</div>
+          <h2>Coaching, engineered like a system.</h2>
+          <p>Every program starts with a baseline, runs on a feedback loop, and gets tuned like a model — because
+            bodies, like data, respond to the right inputs.</p>
+        </div>
+        <div class="grid-3">
+          <div class="card fade-up">
+            <span class="tag-num">SET 01</span>
+            <h3>Strength &amp; Conditioning</h3>
+            <p>Progressive overload programs built around your recovery, mobility and goals — tracked week over week.
+            </p>
+          </div>
+          <div class="card fade-up">
+            <span class="tag-num">SET 02</span>
+            <h3>Diet &amp; Macro Planning</h3>
+            <p>Custom nutrition plans built on your TDEE, food preferences, and lifestyle — sustainable, not
+              restrictive.</p>
+          </div>
+          <div class="card fade-up">
+            <span class="tag-num">SET 03</span>
+            <h3>Data-Backed Adjustments</h3>
+            <p>My AIML background means your plan isn't static — I track patterns in your progress and iterate
+              accordingly.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head fade-up">
+          <div class="eyebrow">In the gym</div>
+          <h2>Training in progress.</h2>
+        </div>
+        <div class="grid-3">
+          <div class="img-card fade-up">
+            <img src="assets/barbell%20trainng%20block.jpg" alt="Barbell training block" width="900"
+              height="1100" loading="lazy" decoding="async">
+            <div class="glass"></div>
+            <div class="glowline"></div>
+            <div class="body">
+              <div class="cat">Strength</div>
+              <h3 class="title">Barbell Training Block</h3>
+              <p class="desc">Structured progressive-overload phases for compound lifts.</p>
+              <div class="badges"><span class="badge">Progressive Overload</span><span class="badge">Recovery</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card fade-up">
+            <img src="assets/Macro-Mapped%20Meal%20Prep.jpg" alt="Client meal prep, macro-mapped"
+              width="900" height="1100" loading="lazy" decoding="async">
+            <div class="glass"></div>
+            <div class="glowline"></div>
+            <div class="body">
+              <div class="cat">Nutrition</div>
+              <h3 class="title">Macro-Mapped Meal Prep</h3>
+              <p class="desc">Flexible diet plans anchored to your TDEE and food preferences.</p>
+              <div class="badges"><span class="badge">Macros</span><span class="badge">Sustainable</span></div>
+            </div>
+          </div>
+          <div class="img-card fade-up">
+            <img src="assets/Live%20Form%20Correction.jpg" alt="Form correction, live session" width="900"
+              height="1100" loading="lazy" decoding="async">
+            <div class="glass"></div>
+            <div class="glowline"></div>
+            <div class="body">
+              <div class="cat">Coaching</div>
+              <h3 class="title">Live Form Correction</h3>
+              <p class="desc">Real-time technique review and session feedback loops.</p>
+              <div class="badges"><span class="badge">Video Review</span><span class="badge">Check-ins</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head fade-up">
+          <div class="eyebrow">The stack</div>
+          <h2>Tools behind the method.</h2>
+          <p>As an AIML B.Tech student I work with the same tooling I use to study systems and data — applied to program
+            design, tracking and iteration.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card fade-up" style="--bc1:#e8a62b;--bc2:#3776ab;--bgc:rgba(55,118,171,.6);">
+            <div class="skill-badge">Py</div>
+            <p>Python</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#ff6f00;--bc2:#ffb300;--bgc:rgba(255,111,0,.6);">
+            <div class="skill-badge">TF</div>
+            <p>TensorFlow</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#d95030;--bc2:#f7931e;--bgc:rgba(217,80,48,.6);">
+            <div class="skill-badge">Sk</div>
+            <p>Scikit-Learn</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#39c0a0;--bc2:#e8e8e8;--bgc:rgba(57,192,160,.6);">
+            <div class="skill-badge">CV</div>
+            <p>OpenCV</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#f16529;--bc2:#e44d26;--bgc:rgba(241,101,41,.6);">
+            <div class="skill-badge">H</div>
+            <p>HTML</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#1572b6;--bc2:#33a9dc;--bgc:rgba(21,114,182,.6);">
+            <div class="skill-badge">C</div>
+            <p>CSS</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#f7df1e;--bc2:#f0db4f;--bgc:rgba(247,223,30,.6);">
+            <div class="skill-badge">JS</div>
+            <p>JavaScript</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#61dafb;--bc2:#00d8ff;--bgc:rgba(97,218,251,.6);">
+            <div class="skill-badge">R</div>
+            <p>React</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#83cd29;--bc2:#539e43;--bgc:rgba(131,205,41,.6);">
+            <div class="skill-badge">N</div>
+            <p>Node.js</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#f05032;--bc2:#de4c36;--bgc:rgba(240,80,50,.6);">
+            <div class="skill-badge">G</div>
+            <p>Git</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#6cc644;--bc2:#333;--bgc:rgba(108,198,68,.6);">
+            <div class="skill-badge">G</div>
+            <p>GitHub</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#007acc;--bc2:#2f9ee0;--bgc:rgba(0,122,204,.6);">
+            <div class="skill-badge">VS</div>
+            <p>VS Code</p>
+          </div>
+          <div class="skill-card fade-up" style="--bc1:#f24e1e;--bc2:#a259ff;--bgc:rgba(242,78,30,.6);">
+            <div class="skill-badge">F</div>
+            <p>Figma</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <div class="page" id="page-about">
+      <section>
+        <div class="eyebrow fade-up">About</div>
+        <div class="about-grid">
+          <div class="about-media fade-up">
+            <div class="img-card" style="aspect-ratio:4/5;">
+              <img src="assets/hero/seenu%20port%201(1).png" alt="Sharky coding a clean workspace — AIML student" width="900" height="1100" loading="lazy"
+                decoding="async">
+              <div class="glass"></div>
+              <div class="glowline"></div>
+              <div class="body">
+                <div class="cat">AI &amp; ML Student</div>
+                <h3 class="title">Clean workspace. Clear model.</h3>
+                <div class="badges"><span class="badge">Modelling</span><span class="badge">Data</span></div>
+              </div>
+            </div>
+            <div class="stat-row">
+              <div>
+                <div class="n">120+</div>
+                <div class="l">Clients</div>
+              </div>
+              <div>
+                <div class="n">3.5</div>
+                <div class="l">Years</div>
+              </div>
+              <div>
+                <div class="n">AIML</div>
+                <div class="l">B.Tech</div>
+              </div>
+              <div>
+                <div class="n">92%</div>
+                <div class="l">Success</div>
+              </div>
+            </div>
+          </div>
+          <div class="fade-up">
+            <h2>Two disciplines. One method.</h2>
+            <p>I'm Sharky — currently pursuing my degree in Artificial Intelligence &amp; Machine Learning, and coaching
+              fitness and nutrition on the side of that. It sounds like an odd pairing until you notice they run on the
+              same logic: define the objective, gather the data, build the model, test it against reality, and refine.
+            </p>
+            <p style="margin-top:1rem;">That's exactly how I coach. Every client gets a baseline assessment, a
+              structured training and diet plan, and check-ins where I actually look at the numbers — weight trends,
+              strength progression, adherence — before making the next call. No copy-paste programs, no fad diets.</p>
+
+            <div class="timeline">
+              <div class="item">
+                <div class="yr">2023 — Present</div>
+                <h4>B.Tech, Artificial Intelligence &amp; Machine Learning</h4>
+                <p>Studying ML systems, data modelling and applied statistics — the same rigor I bring to program
+                  design.</p>
+              </div>
+              <div class="item">
+                <div class="yr">2022 — Present</div>
+                <h4>Independent Fitness Coach &amp; Diet Consultant</h4>
+                <p>Coaching strength, fat-loss and recomposition clients online and in-gym with personalised, trackable
+                  programs.</p>
+              </div>
+              <div class="item">
+                <div class="yr">Ongoing</div>
+                <h4>Fitness Content &amp; Influencer Work</h4>
+                <p>Sharing training breakdowns, diet myths, and real client transformations across social platforms.</p>
+              </div>
+            </div>
+
+            <div class="hero-actions" style="margin-top:2.4rem;">
+              <a class="btn" data-page="contact">Work with me →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ SERVICES ============ -->
+    <div class="page" id="page-services">
+      <section>
+        <div class="section-head fade-up">
+          <div class="eyebrow">Programs</div>
+          <h2>Pick your track.</h2>
+          <p>Every program is built around you — your schedule, your equipment access, your food preferences. These are
+            starting points, not fixed menus.</p>
+        </div>
+
+        <div class="service-row fade-up">
+          <div class="n">01</div>
+          <div>
+            <h3>1:1 Personal Coaching</h3>
+            <p>Fully custom training program, weekly check-ins, video form review, and direct messaging support.</p>
+          </div>
+          <div class="price">Monthly</div>
+        </div>
+        <div class="service-row fade-up">
+          <div class="n">02</div>
+          <div>
+            <h3>Diet &amp; Macro Planning</h3>
+            <p>Personalised nutrition plan based on your TDEE, goals and food preferences, with monthly recalibration.
+            </p>
+          </div>
+          <div class="price">Monthly</div>
+        </div>
+        <div class="service-row fade-up">
+          <div class="n">03</div>
+          <div>
+            <h3>Transformation Package</h3>
+            <p>Training + diet combined, with progress-photo tracking and bi-weekly data reviews.</p>
+          </div>
+          <div class="price">12-week program</div>
+        </div>
+        <div class="service-row fade-up">
+          <div class="n">04</div>
+          <div>
+            <h3>One-Time Consultation</h3>
+            <p>A single deep-dive session covering training split, diet audit, and a clear action plan to take away.</p>
+          </div>
+          <div class="price">Single session</div>
+        </div>
+
+        <div class="section-head fade-up" style="margin-top:5rem;">
+          <div class="eyebrow">Proof</div>
+          <h2>Built on real sessions.</h2>
+        </div>
+        <div class="grid-2">
+          <div class="img-card fade-up">
+            <img src="assets/In-Person%20Technique%20Focus.jpg"
+              alt="1:1 personal training session — technique focus" width="900" height="1100" loading="lazy"
+              decoding="async">
+            <div class="glass"></div>
+            <div class="glowline"></div>
+            <div class="body">
+              <div class="cat">1:1 Coaching</div>
+              <h3 class="title">In-Person Technique Focus</h3>
+              <p class="desc">Hands-on form guidance with video review for every session.</p>
+              <div class="badges"><span class="badge">Form</span><span class="badge">Weekly</span></div>
+            </div>
+          </div>
+          <div class="img-card fade-up">
+            <img src="assets/Macro-Balanced%20Diet%20Plan.jpg" alt="Diet plan, macro-balanced" width="900"
+              height="1100" loading="lazy" decoding="async">
+            <div class="glass"></div>
+            <div class="glowline"></div>
+            <div class="body">
+              <div class="cat">Nutrition</div>
+              <h3 class="title">Macro-Balanced Diet Plan</h3>
+              <p class="desc">Recalibrated monthly against your real-world adherence.</p>
+              <div class="badges"><span class="badge">TDEE</span><span class="badge">Recalibrated</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions fade-up" style="margin-top:3rem; justify-content:center;">
+          <a class="btn" data-page="contact">Get your custom plan →</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ CONTACT ============ -->
+    <div class="page" id="page-contact">
+      <section>
+        <div class="eyebrow fade-up">Contact</div>
+        <h2 class="fade-up">Let's build your plan.</h2>
+        <p class="fade-up" style="margin-bottom:3rem;">Tell me your goal and current routine — I'll get back with next
+          steps.</p>
+
+        <div class="contact-grid">
+          <form class="fade-up" id="contactForm" action="https://formsubmit.co/ajax/sharkyyfitness@gmail.com"
+            method="POST">
+            <input type="hidden" name="_subject" value="New enquiry — Sharky Fitness website">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <div class="circle-avatar">
+              <img src="assets/hero/seenu%20port%201(1).png" alt="Sharky profile" width="280" height="280"
+                loading="lazy" decoding="async">
+            </div>
+            <div class="field"><label>Name</label><input type="text" name="Name" placeholder="Your name" required></div>
+            <div class="field"><label>Email</label><input type="email" name="Email" placeholder="you@email.com"
+                required></div>
+            <div class="field"><label>Goal</label><input type="text" name="Goal"
+                placeholder="e.g. Fat loss, strength, diet plan"></div>
+            <div class="field"><label>Message</label><textarea rows="5" name="Message"
+                placeholder="Tell me a bit about your routine and goals..."></textarea></div>
+            <button class="btn" type="submit" id="contactSubmit">Send message →</button>
+            <p id="formStatus" style="margin-top:1rem; font-family:var(--mono); font-size:0.78rem; display:none;"></p>
+          </form>
+
+          <div class="contact-info fade-up">
+            <div class="item">
+              <div class="k">Email</div>
+              <div class="v"><a href="mailto:sharkyyfitness@gmail.com"
+                  style="color:var(--text); border-bottom:1px solid var(--line); transition:color .2s ease, border-color .2s ease;"
+                  onmouseover="this.style.color='var(--ember)'; this.style.borderColor='var(--ember)';"
+                  onmouseout="this.style.color='var(--text)'; this.style.borderColor='var(--line)';">sharkyyfitness@gmail.com</a>
+              </div>
+            </div>
+            <div class="item">
+              <div class="k">Location</div>
+              <div class="v">Madurai, Tamil Nadu, India</div>
+            </div>
+            <div class="item">
+              <div class="k">Social</div>
+              <div class="v"><a href="https://instagram.com/shredded.seenu" target="_blank" rel="noopener noreferrer"
+                  style="color:var(--text); border-bottom:1px solid var(--line); transition:color .2s ease, border-color .2s ease;"
+                  onmouseover="this.style.color='var(--ember)'; this.style.borderColor='var(--ember)';"
+                  onmouseout="this.style.color='var(--text)'; this.style.borderColor='var(--line)';">@shredded.seenu —
+                  Instagram ↗</a></div>
+            </div>
+            <div class="item">
+              <div class="k">Hours</div>
+              <div class="v">Mon–Sat, 9 AM – 9 PM IST</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2026 SHARKY FITNESS — FITNESS COACHING &amp; DIET PROGRAMMING</p>
+    <p>BUILT WITH DISCIPLINE + DATA</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
