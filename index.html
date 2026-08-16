@@ -11,6 +11,8 @@
     href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 
 <body>
@@ -388,11 +390,8 @@
           steps.</p>
 
         <div class="contact-grid">
-          <form class="fade-up" id="contactForm" action="https://formsubmit.co/ajax/sharkyyfitness@gmail.com"
-            method="POST">
-            <input type="hidden" name="_subject" value="New enquiry — Sharky Fitness website">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
+          <form class="fade-up" id="contactForm">
+
             <div class="circle-avatar">
               <img src="assets/hero/seenu%20port%201(1).png" alt="Sharky profile" width="280" height="280"
                 loading="lazy" decoding="async">
